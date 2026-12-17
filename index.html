@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ATP Fast Garage | BMW Teknik Veritabanı, M57D30 Mühendislik Merkezi & OEM ETK Kataloğu</title>
+  <meta name="description" content="Ali Turan Parlakkaya tarafından kurulan ATP Fast Garage: BMW motor kataloğu, M57D30 teknik merkezi, OEM ETK parça kodları, tork değerleri ve arıza tespiti / yazılım hizmetleri." />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Üst Motorsport Şerit Çizgisi -->
+  <div class="m-top-stripe" aria-hidden="true">
+    <span></span><span></span><span></span>
+  </div>
+
+  <!-- Üst Menü (Header) -->
+  <header class="site-header" id="ust-menu">
+    <div class="container header-inner">
+      <!-- Marka Logosu -->
+      <a href="#ana-sayfa" class="brand-logo" aria-label="ATP Fast Garage Ana Sayfa">
+        <svg class="logo-svg" viewBox="0 0 210 52" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="ATP Fast Garage Logosu">
+          <defs>
+            <linearGradient id="logoMetal" x1="4" y1="4" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#F1F5F9"/>
+              <stop offset="45%" stop-color="#94A3B8"/>
+              <stop offset="100%" stop-color="#E2E8F0"/>
+            </linearGradient>
+            <linearGradient id="logoCarbon" x1="6" y1="6" x2="46" y2="46" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#252930"/>
+              <stop offset="100%" stop-color="#111317"/>
+            </linearGradient>
+            <pattern id="carbonWeave" width="4" height="4" patternUnits="userSpaceOnUse">
+              <rect width="2" height="2" fill="#2A2F38" opacity="0.45"/>
+              <rect x="2" y="2" width="2" height="2" fill="#181B20" opacity="0.45"/>
+            </pattern>
+          </defs>
+          <!-- BMW-İlhamlı Roundel Arma -->
+          <circle cx="26" cy="26" r="22.5" fill="url(#logoCarbon)" stroke="url(#logoMetal)" stroke-width="2"/>
+          <circle cx="26" cy="26" r="18.5" fill="url(#carbonWeave)" stroke="#333942" stroke-width="0.9"/>
+          <!-- Üst Sağ ve Alt Sol Teknik Kadran -->
+          <path d="M26 7.5 A18.5 18.5 0 0 1 44.5 26 L26 26 Z" fill="#0066B1" opacity="0.26"/>
+          <path d="M7.5 26 A18.5 18.5 0 0 1 26 44.5 L26 26 Z" fill="#0066B1" opacity="0.16"/>
+          <!-- Yarış Şeritleri (Açık Mavi / Mavi / Kırmızı) -->
+          <path d="M11 33 L16 17 L19.5 17 L14.5 33 Z" fill="#38A3E8"/>
+          <path d="M15.5 33 L20.5 17 L24 17 L19 33 Z" fill="#0066B1"/>
+          <path d="M20 33 L25 17 L28.5 17 L23.5 33 Z" fill="#E22718"/>
+          <!-- ATP Metalik Baş Harfler -->
+          <text x="31" y="31.5" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-weight="900" font-size="13.5" letter-spacing="0.6" fill="#F8FAFC" stroke="#101216" stroke-width="0.7">ATP</text>
+          <!-- Tipografi -->
+          <text x="58" y="23" font-family="Inter, Arial, sans-serif" font-weight="800" font-size="15.5" letter-spacing="1.2" fill="#F8FAFC">ATP <tspan fill="#94A3B8" font-weight="600">FAST GARAGE</tspan></text>
+          <rect x="58" y="28.5" width="32" height="2" fill="#38A3E8"/>
+          <rect x="91" y="28.5" width="32" height="2" fill="#0066B1"/>
+          <rect x="124" y="28.5" width="32" height="2" fill="#E22718"/>
+          <text x="58" y="42" font-family="'JetBrains Mono', monospace" font-weight="500" font-size="8.8" letter-spacing="1.4" fill="#9AA3AF">ALMAN MOTOR MÜHENDİSLİĞİ</text>
+        </svg>
+      </a>
+
+      <!-- Navigasyon Bağlantıları -->
+      <nav class="main-nav" aria-label="Ana Navigasyon">
+        <a href="#ana-sayfa" class="nav-link active">Ana Sayfa</a>
+        <a href="#motor-katalogu" class="nav-link">Motor Kataloğu</a>
+        <a href="#m57-ozel" class="nav-link">M57D30 Özel</a>
+        <a href="#teknik-semalar" class="nav-link">Teknik Şemalar &amp; Parça Kodları</a>
+        <a href="#iletisim" class="nav-link">İletişim</a>
+      </nav>
+
+      <!-- Arama ve Hızlı Arama Butonu -->
+      <div class="header-actions">
+        <div class="global-search-wrap" id="globalSearchWrap">
+          <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="11" cy="11" r="7.5" />
+            <path d="M20 20L16.4 16.4" stroke-linecap="round" />
+          </svg>
+          <input
+            type="search"
+            id="globalSearchInput"
+            class="global-search-input"
+            placeholder="Motor kodu veya OEM parça numarası ara..."
+            aria-label="Motor kodu veya OEM parça numarası ara"
+            autocomplete="off"
+          />
+          <div class="search-results-dropdown" id="globalSearchDropdown" role="listbox" aria-label="Arama Sonuçları"></div>
+        </div>
+
+        <a href="tel:+905334124211" class="btn-call-header" title="Hemen Ara: 0533 412 42 11">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          <span>0533 412 42 11</span>
+        </a>
+
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menüyü Aç/Kapat" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobil Açılır Menü -->
+    <div class="mobile-drawer" id="mobileDrawer">
+      <nav class="mobile-nav">
+        <a href="#ana-sayfa" class="mobile-link">Ana Sayfa</a>
+        <a href="#motor-katalogu" class="mobile-link">Motor Kataloğu</a>
+        <a href="#m57-ozel" class="mobile-link">M57D30 Özel</a>
+        <a href="#teknik-semalar" class="mobile-link">Teknik Şemalar &amp; Parça Kodları</a>
+        <a href="#iletisim" class="mobile-link">İletişim</a>
+      </nav>
+      <a href="tel:+905334124211" class="btn btn-primary mobile-call-cta">Hızlı Ara: 0533 412 42 11</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. GİRİŞ ALANI (HERO SECTION) -->
+    <section class="hero-section" id="ana-sayfa">
+      <!-- Yüksek Kontrastlı Sıralı 6 Silindir Turbo Dizel Motor Wireframe Blueprint SVG -->
+      <div class="hero-blueprint-bg" aria-hidden="true">
+        <svg viewBox="0 0 1400 720" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+          <defs>
+            <pattern id="cadGridSmall" width="24" height="24" patternUnits="userSpaceOnUse">
+              <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1E293B" stroke-width="0.6"/>
+            </pattern>
+            <pattern id="cadGridLarge" width="120" height="120" patternUnits="userSpaceOnUse">
+              <rect width="120" height="120" fill="url(#cadGridSmall)"/>
+              <path d="M 120 0 L 0 0 0 120" fill="none" stroke="#0066B1" stroke-width="0.7" opacity="0.25"/>
+            </pattern>
+            <radialGradient id="heroGlow" cx="68%" cy="48%" r="48%">
+              <stop offset="0%" stop-color="#0066B1" stop-opacity="0.22"/>
+              <stop offset="65%" stop-color="#121212" stop-opacity="0.1"/>
+              <stop offset="100%" stop-color="#121212" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+          <rect width="1400" height="720" fill="url(#cadGridLarge)"/>
+          <rect width="1400" height="720" fill="url(#heroGlow)"/>
+
+          <!-- Sağ Tarafta Sıralı 6 Silindir Turbo Dizel CAD Wireframe -->
+          <g transform="translate(590, 80)" stroke="#38A3E8" stroke-linecap="round" stroke-linejoin="round" opacity="0.65">
+            <!-- Motor Blok Dış Çerçeve -->
+            <rect x="70" y="210" width="540" height="215" rx="6" stroke="#0066B1" stroke-width="1.6" fill="#0066B1" fill-opacity="0.03"/>
+            <rect x="85" y="135" width="510" height="75" rx="4" stroke="#64748B" stroke-width="1.3"/>
+            <!-- Valf Kapağı ve Enjektör Yuvaları -->
+            <path d="M95 135 L115 95 H565 L585 135" stroke="#94A3B8" stroke-width="1.4"/>
+            <!-- 6 Silindir Gömlekleri & Pistonlar -->
+            <g stroke="#38A3E8" stroke-width="1.2">
+              <!-- Silindir 1 -->
+              <rect x="112" y="228" width="60" height="142" stroke-dasharray="4 3"/>
+              <rect x="118" y="255" width="48" height="36" rx="2" stroke="#E2E8F0" stroke-width="1.1"/>
+              <line x1="142" y1="291" x2="142" y2="395" stroke="#94A3B8" stroke-width="2"/>
+              <line x1="142" y1="100" x2="142" y2="235" stroke="#E22718" stroke-width="1.3"/>
+              <!-- Silindir 2 -->
+              <rect x="192" y="228" width="60" height="142" stroke-dasharray="4 3"/>
+              <rect x="198" y="295" width="48" height="36" rx="2" stroke="#E2E8F0" stroke-width="1.1"/>
+              <line x1="222" y1="331" x2="222" y2="395" stroke="#94A3B8" stroke-width="2"/>
+              <line x1="222" y1="100" x2="222" y2="235" stroke="#E22718" stroke-width="1.3"/>
+              <!-- Silindir 3 -->
+              <rect x="272" y="228" width="60" height="142" stroke-dasharray="4 3"/>
+              <rect x="278" y="270" width="48" height="36" rx="2" stroke="#E2E8F0" stroke-width="1.1"/>
+              <line x1="302" y1="306" x2="302" y2="395" stroke="#94A3B8" stroke-width="2"/>
+              <line x1="302" y1="100" x2="302" y2="235" stroke="#E22718" stroke-width="1.3"/>
+              <!-- Silindir 4 -->
+              <rect x="352" y="228" width="60" height="142" stroke-dasharray="4 3"/>
+              <rect x="358" y="270" width="48" height="36" rx="2" stroke="#E2E8F0" stroke-width="1.1"/>
+              <line x1="382" y1="306" x2="382" y2="395" stroke="#94A3B8" stroke-width="2"/>
+              <line x1="382" y1="100" x2="382" y2="235" stroke="#E22718" stroke-width="1.3"/>
+              <!-- Silindir 5 -->
+              <rect x="432" y="228" width="60" height="142" stroke-dasharray="4 3"/>
+              <rect x="438" y="295" width="48" height="36" rx="2" stroke="#E2E8F0" stroke-width="1.1"/>
+              <line x1="462" y1="331" x2="462" y2="395" stroke="#94A3B8" stroke-width="2"/>
+              <line x1="462" y1="100" x2="462" y2="235" stroke="#E22718" stroke-width="1.3"/>
+              <!-- Silindir 6 -->
+              <rect x="512" y="228" width="60" height="142" stroke-dasharray="4 3"/>
+              <rect x="518" y="255" width="48" height="36" rx="2" stroke="#E2E8F0" stroke-width="1.1"/>
+              <line x1="542" y1="291" x2="542" y2="395" stroke="#94A3B8" stroke-width="2"/>
+              <line x1="542" y1="100" x2="542" y2="235" stroke="#E22718" stroke-width="1.3"/>
+            </g>
+
+            <!-- Common Rail Yakıt Rayı -->
+            <rect x="125" y="84" width="435" height="12" rx="6" stroke="#E22718" stroke-width="1.6"/>
+            <!-- Krank Mili Ekseni ve Damper Kasnağı -->
+            <line x1="20" y1="395" x2="645" y2="395" stroke="#0066B1" stroke-width="1.2" stroke-dasharray="10 4"/>
+            <circle cx="48" cy="395" r="34" stroke="#E2E8F0" stroke-width="1.5"/>
+            <circle cx="48" cy="395" r="22" stroke="#38A3E8" stroke-width="1"/>
+            <circle cx="48" cy="395" r="8" stroke="#E22718" stroke-width="1.2"/>
+            <!-- Eksantrik Dişlileri & Zamanlama Zinciri -->
+            <circle cx="48" cy="148" r="24" stroke="#94A3B8" stroke-width="1.4"/>
+            <circle cx="48" cy="148" r="10" stroke="#38A3E8" stroke-width="1"/>
+            <path d="M26 148 L18 395 M70 148 L78 395" stroke="#64748B" stroke-width="1.2" stroke-dasharray="5 3"/>
+
+            <!-- Turboşarj Salyangoz (Kompresör + Türbin) -->
+            <g transform="translate(650, 220)">
+              <circle cx="0" cy="0" r="58" stroke="#38A3E8" stroke-width="1.6" fill="#0066B1" fill-opacity="0.06"/>
+              <circle cx="0" cy="0" r="38" stroke="#94A3B8" stroke-width="1.1"/>
+              <circle cx="0" cy="0" r="16" stroke="#E22718" stroke-width="1.3"/>
+              <!-- Turbo Kanatçıkları -->
+              <path d="M0 -16 L6 -34 M14 -8 L32 -12 M14 8 L32 14 M0 16 L-8 34 M-14 8 L-32 10 M-14 -8 L-30 -16" stroke="#E2E8F0" stroke-width="1"/>
+              <!-- Intercooler Boru Hattı -->
+              <path d="M0 -58 V-115 H-110" stroke="#38A3E8" stroke-width="1.5"/>
+              <path d="M-58 0 H-40" stroke="#E22718" stroke-width="2"/>
+            </g>
+
+            <!-- Yağ Karteri -->
+            <path d="M85 425 L105 490 H560 L595 425" stroke="#64748B" stroke-width="1.4"/>
+            <!-- Teknik Ölçülendirme Çizgileri -->
+            <line x1="112" y1="530" x2="572" y2="530" stroke="#475569" stroke-width="1"/>
+            <line x1="112" y1="522" x2="112" y2="538" stroke="#475569" stroke-width="1"/>
+            <line x1="572" y1="522" x2="572" y2="538" stroke="#475569" stroke-width="1"/>
+            <text x="342" y="548" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="11" fill="#64748B" stroke="none">SILINDIR ÇAPI 84.0 mm × STROK 90.0 mm // 2993 CC I6 DİZEL</text>
+          </g>
+        </svg>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-badge-row">
+          <span class="tech-badge">
+            <span class="dot-live"></span>
+            BMW TEKNİK VERİTABANI &amp; PERFORMANS MERKEZİ
+          </span>
+          <span class="tech-badge mono-badge">KURUCU: ALİ TURAN PARLAKKAYA</span>
+        </div>
+
+        <h1 class="hero-title">
+          Alman Motor Mühendisliği:<br />
+          <span class="text-gradient">Hassas Veritabanı, OEM ETK &amp; M57 Uzmanlığı</span>
+        </h1>
+
+        <p class="hero-subtitle">
+          ATP Fast Garage; BMW dizel ve benzinli motor aileleri için sıkma tork değerleri, OEM parça numaraları, kronik arıza çözümleri ve Stage 1–3 kalibrasyon mühendisliğini tek çatı altında sunar.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#m57-ozel" class="btn btn-primary">
+            <span>M57D30 Özel Merkezini İncele</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M5 12h14M13 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+          <a href="#teknik-semalar" class="btn btn-secondary">OEM ETK Şemaları &amp; Parça Kodları</a>
+          <a href="#iletisim" class="btn btn-outline-red">Arıza Tespiti &amp; Yazılım Talebi</a>
+        </div>
+
+        <!-- Özet Mühendislik Metrikleri -->
+        <div class="hero-metrics">
+          <div class="metric-card">
+            <span class="metric-value mono">10 SERİ</span>
+            <span class="metric-label">Kapsamlı BMW Motor Kataloğu</span>
+          </div>
+          <div class="metric-card">
+            <span class="metric-value mono">306D1–D5</span>
+            <span class="metric-label">M57D30 Varyant &amp; Stage Rehberi</span>
+          </div>
+          <div class="metric-card">
+            <span class="metric-value mono">OEM ETK</span>
+            <span class="metric-label">Parça Kodları &amp; Tork (Nm) Tablosu</span>
+          </div>
+          <div class="metric-card">
+            <span class="metric-value mono">0533 412 42 11</span>
+            <span class="metric-label">Doğrudan Garaj Teknik Destek</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. BMW MOTOR KATALOĞU -->
+    <section class="section-block" id="motor-katalogu">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">01 // BMW MOTOR VERİTABANI</span>
+            <h2 class="section-title">BMW Motor Kataloğu</h2>
+            <p class="section-desc">
+              Dizel, benzinli ve M Motorsport serisi tüm temel BMW motor ailelerinin teknik mimarisi, güç aralıkları ve kronik bakım gereksinimleri.
+            </p>
+          </div>
+          <!-- Hızlı Filtre Sekmeleri -->
+          <div class="filter-tabs" role="tablist" aria-label="Motor Kategorisi Filtreleri">
+            <button type="button" class="filter-tab active" data-filter="Tümü" role="tab" aria-selected="true">Tümü <span class="tab-count" id="countAll">10</span></button>
+            <button type="button" class="filter-tab" data-filter="Dizel" role="tab" aria-selected="false">Dizel <span class="tab-count" id="countDiesel">5</span></button>
+            <button type="button" class="filter-tab" data-filter="Benzinli" role="tab" aria-selected="false">Benzinli <span class="tab-count" id="countPetrol">5</span></button>
+            <button type="button" class="filter-tab" data-filter="M Serisi" role="tab" aria-selected="false">M Serisi <span class="tab-count" id="countM">1</span></button>
+          </div>
+        </div>
+
+        <div class="engine-grid" id="engineGrid">
+          <!-- JS tarafından dinamik doldurulacak -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. ÖNE ÇIKAN MOTOR – BMW M57D30 ÖZEL MERKEZİ -->
+    <section class="section-block section-alt" id="m57-ozel">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">02 // ÖNE ÇIKAN MOTOR MÜHENDİSLİK DOSYASI</span>
+            <h2 class="section-title">BMW M57D30 Özel Merkezi</h2>
+            <p class="section-desc">
+              Efsanevi 3.0L sıralı 6 silindirli dizel motorun <strong>306D1</strong>’den <strong>306D5 Bi-Turbo</strong>’ya kadar tüm nesillerini teknik parametreleri, kronik çözüm reçeteleri ve Stage 1–3 donanım listeleriyle inceleyin.
+            </p>
+          </div>
+          <div class="variant-tabs" id="m57VariantTabs" role="tablist" aria-label="M57D30 Varyant Seçimi">
+            <button type="button" class="variant-tab active" data-variant="306D1" role="tab" aria-selected="true">
+              <span class="v-code">306D1</span>
+              <span class="v-sub">184–193 BG</span>
+            </button>
+            <button type="button" class="variant-tab" data-variant="306D2" role="tab" aria-selected="false">
+              <span class="v-code">306D2</span>
+              <span class="v-sub">204–218 BG</span>
+            </button>
+            <button type="button" class="variant-tab" data-variant="306D3" role="tab" aria-selected="false">
+              <span class="v-code">306D3</span>
+              <span class="v-sub">231–235 BG</span>
+            </button>
+            <button type="button" class="variant-tab" data-variant="306D4" role="tab" aria-selected="false">
+              <span class="v-code">306D4</span>
+              <span class="v-sub">272 BG Bi-Turbo</span>
+            </button>
+            <button type="button" class="variant-tab" data-variant="306D5" role="tab" aria-selected="false">
+              <span class="v-code">306D5</span>
+              <span class="v-sub">286 BG Bi-Turbo</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- M57D30 Dinamik İçerik Alanı -->
+        <div class="m57-dashboard" id="m57Dashboard">
+          <!-- JS tarafından seçili varyant render edilecek -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. İNTERAKTİF TEKNİK ÇİZİMLER VE OEM PARÇA KODLARI -->
+    <section class="section-block" id="teknik-semalar">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">03 // RESMİ ETK PARÇA KATALOĞU SİSTEMİ</span>
+            <h2 class="section-title">İnteraktif Teknik Çizimler ve OEM Parça Kodları</h2>
+            <p class="section-desc">
+              Motor bloğu, turbo sistemi ve yakıt enjeksiyon grubuna ait teknik şema noktalarına tıklayarak ilgili OEM parça kodunu, sıkma tork değerini (Nm) ve sıvı kapasitesini görüntüleyin.
+            </p>
+          </div>
+        </div>
+
+        <!-- Grup Sekmeleri & Tablo Arama -->
+        <div class="etk-toolbar">
+          <div class="etk-group-tabs" id="etkGroupTabs" role="tablist" aria-label="ETK Montaj Grupları">
+            <button type="button" class="etk-tab active" data-group="block" role="tab" aria-selected="true">Motor Bloğu ve Krank Grubu</button>
+            <button type="button" class="etk-tab" data-group="turbo" role="tab" aria-selected="false">Turbo ve Emme Sistemi</button>
+            <button type="button" class="etk-tab" data-group="fuel" role="tab" aria-selected="false">Yakıt ve Enjeksiyon Sistemi</button>
+          </div>
+
+          <div class="etk-search-box">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="11" cy="11" r="7.5" />
+              <path d="M20 20L16.4 16.4" stroke-linecap="round" />
+            </svg>
+            <input
+              type="search"
+              id="etkTableSearch"
+              placeholder="ETK parça kodu, parça adı veya tork ara..."
+              aria-label="ETK parça tablosunda ara"
+            />
+          </div>
+        </div>
+
+        <!-- İki Sütunlu ETK Düzeni: Sol Teknik Çizim + Sağ OEM Tablo -->
+        <div class="etk-layout">
+          <div class="etk-blueprint-panel">
+            <div class="blueprint-panel-header">
+              <div>
+                <span class="mono blueprint-code" id="etkGroupCode">Grup 11 – Motor Mekanik (M57D30)</span>
+                <h3 id="etkDiagramSubtitle">ETK Şema 11_2314 / Blok, Krank Mili, Damper ve Yağlama</h3>
+              </div>
+              <span class="blueprint-badge">İNTERAKTİF ŞEMA</span>
+            </div>
+
+            <div class="svg-blueprint-stage" id="etkSvgStage">
+              <!-- JS tarafından aktif gruba göre interaktif CAD SVG şeması render edilir -->
+            </div>
+
+            <div class="blueprint-legend">
+              <span><strong>İpucu:</strong> Teknik çizim üzerindeki numaralı noktalara tıklayarak sağdaki tabloda ilgili OEM parçayı işaretleyebilirsiniz.</span>
+            </div>
+          </div>
+
+          <div class="etk-table-panel">
+            <div class="table-responsive">
+              <table class="etk-table">
+                <thead>
+                  <tr>
+                    <th>Poz.</th>
+                    <th>OEM Parça Kodu</th>
+                    <th>Parça Adı</th>
+                    <th>Sıkma Tork Değerleri (Nm)</th>
+                    <th>Sıvı / Yağ Kapasiteleri</th>
+                  </tr>
+                </thead>
+                <tbody id="etkTableBody">
+                  <!-- JS tarafından render edilecek -->
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sıvı, Yağ ve Bakım Kapasiteleri Referans Şeridi -->
+        <div class="fluids-panel">
+          <div class="fluids-header">
+            <h3>Sıvı, Yağ ve Bakım Kapasiteleri Referans Tablosu</h3>
+            <span class="mono">BMW LL-04 / LL-01 / ZF LIFEGUARD STANDARTLARI</span>
+          </div>
+          <div class="fluids-grid" id="fluidsGrid">
+            <!-- JS tarafından doldurulacak -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. GARAJ İLETİŞİM & RANDEVU -->
+    <section class="section-block section-alt" id="iletisim">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">04 // TEKNİK DESTEK &amp; SERVİS RANDEVUSU</span>
+            <h2 class="section-title">Garaj İletişim &amp; Randevu</h2>
+            <p class="section-desc">
+              Mekanik arıza tespiti, OEM parça temini, Swirl Flap / EGR mekanik çözümleri ve özel Stage 1–3 ECU kalibrasyonu için doğrudan bizimle iletişime geçin.
+            </p>
+          </div>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Sol: Yetkili Bilgileri ve Doğrudan Kanallar -->
+          <div class="contact-info-card">
+            <div class="contact-brand-header">
+              <span class="contact-tag">YETKİLİ MOTORSPORLARI &amp; DİZEL PERFORMANS</span>
+              <h3>ATP Fast Garage – Ali Turan Parlakkaya</h3>
+              <p>BMW dizel ve benzinli motorlarda ISTA/D diyagnostik, mekanik revizyon, OEM parça tedariği ve güvenli dinamometre odaklı yazılım çözümleri.</p>
+            </div>
+
+            <div class="contact-methods">
+              <div class="contact-method-item">
+                <span class="method-label">Garaj &amp; Yetkili</span>
+                <span class="method-value">Ali Turan Parlakkaya</span>
+              </div>
+              <div class="contact-method-item">
+                <span class="method-label">Telefon / WhatsApp</span>
+                <a href="tel:+905334124211" class="method-value mono link-highlight">+90 533 412 42 11</a>
+              </div>
+              <div class="contact-method-item">
+                <span class="method-label">Uzmanlık Odakları</span>
+                <span class="method-value">M57D30 (306D1–D5), N57, B58, S58, ZF 6HP/8HP</span>
+              </div>
+              <div class="contact-method-item">
+                <span class="method-label">Çalışma Saatleri</span>
+                <span class="method-value">Pazartesi – Cumartesi: 09:00 – 19:00</span>
+              </div>
+            </div>
+
+            <div class="contact-cta-buttons">
+              <a href="tel:+905334124211" class="btn btn-primary">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                </svg>
+                <span>Hemen Ara (+90 533 412 42 11)</span>
+              </a>
+              <a
+                href="https://wa.me/905334124211?text=Merhaba%20Ali%20Turan%20Bey%2C%20ATP%20Fast%20Garage%20%C3%BCzerinden%20arac%C4%B1m%20i%C3%A7in%20teknik%20destek%20ve%20randevu%20almak%20istiyorum."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-whatsapp"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+                </svg>
+                <span>WhatsApp ile Doğrudan Yaz</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Sağ: Talep Formu -->
+          <div class="contact-form-card">
+            <div class="form-header">
+              <h3>Arıza Tespiti / Parça &amp; Yazılım Talebi</h3>
+              <p>Şasi numaranızın son 7 hanesini veya motor kodunuzu paylaşarak hızlı teknik dönüş alın.</p>
+            </div>
+
+            <form id="serviceRequestForm" novalidate>
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label for="fullName">Ad Soyad *</label>
+                  <input type="text" id="fullName" name="fullName" placeholder="Örn: Ahmet Yılmaz" required />
+                </div>
+                <div class="form-group">
+                  <label for="phone">Telefon *</label>
+                  <input type="tel" id="phone" name="phone" placeholder="05XX XXX XX XX" required />
+                </div>
+              </div>
+
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label for="vinOrEngine">Şasi / Motor Kodu *</label>
+                  <input type="text" id="vinOrEngine" name="vinOrEngine" placeholder="Örn: M57D30 306D3 / WBA..." required />
+                </div>
+                <div class="form-group">
+                  <label for="requestType">Talep Kategorisi</label>
+                  <select id="requestType" name="requestType">
+                    <option value="Arıza Tespiti">Arıza Tespiti &amp; Diyagnostik</option>
+                    <option value="OEM Parça &amp; Bakım">OEM Parça &amp; Periyodik Bakım</option>
+                    <option value="Yazılım &amp; Stage Kalibrasyon">Yazılım &amp; Stage 1–3 Kalibrasyon</option>
+                    <option value="Swirl Flap / EGR / Mekanik Revizyon">Swirl Flap / EGR / Mekanik Revizyon</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="message">Mesaj *</label>
+                <textarea id="message" name="message" rows="4" placeholder="Aracınızdaki belirtileri, istediğiniz parça kodunu veya Stage hedefini yazınız..." required></textarea>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary btn-submit">
+                  <span>Talebi Oluştur ve Gönder</span>
+                </button>
+              </div>
+
+              <div class="form-feedback" id="formFeedback" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Alt Bilgi (Footer) -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="footer-title">ATP FAST GARAGE</div>
+        <p>Kurucu &amp; Baş Teknisyen: <strong>Ali Turan Parlakkaya</strong></p>
+        <p class="footer-sub">BMW Motor Veritabanı, M57D30 Mühendislik Merkezi ve OEM ETK Teknik Portalı.</p>
+      </div>
+
+      <div class="footer-links">
+        <span class="footer-heading">Hızlı Erişim</span>
+        <a href="#ana-sayfa">Ana Sayfa</a>
+        <a href="#motor-katalogu">Motor Kataloğu</a>
+        <a href="#m57-ozel">M57D30 Özel</a>
+        <a href="#teknik-semalar">Teknik Şemalar &amp; Parça Kodları</a>
+        <a href="#iletisim">İletişim</a>
+      </div>
+
+      <div class="footer-contact">
+        <span class="footer-heading">Doğrudan İletişim</span>
+        <a href="tel:+905334124211" class="mono">+90 533 412 42 11</a>
+        <a href="https://wa.me/905334124211" target="_blank" rel="noopener noreferrer">WhatsApp Teknik Destek Hattı</a>
+        <span class="footer-note">Tüm teknik veriler mühendislik referansı amaçlıdır.</span>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <span>© 2026 ATP Fast Garage – Ali Turan Parlakkaya. Tüm hakları saklıdır.</span>
+        <span class="mono">STANDART: DIN / BMW ETK // TR-MÜHENDİSLİK PORTALI</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Motor Detay Penceresi (Modal) -->
+  <div class="modal-backdrop" id="engineModalBackdrop" hidden>
+    <div class="engine-modal" role="dialog" aria-modal="true" aria-labelledby="modalEngineTitle">
+      <button type="button" class="modal-close" id="engineModalClose" aria-label="Pencereyi Kapat">✕</button>
+      <div id="engineModalBody"></div>
+    </div>
+  </div>
+
+  <!-- Kopyalama Bildirimi (Toast) -->
+  <div class="toast-notification" id="toastNotification" role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
